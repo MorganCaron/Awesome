@@ -73,7 +73,7 @@
 ### Image Generation
 - [:star: :wrench: Dall-E 2](https://labs.openai.com)
 - [:star: :wrench: MidJourney](https://www.midjourney.com/)
-- [:star: :wrench: Stable Diffusion](https://stablediffusionweb.com/#demo)
+- [:star: :wrench: Stable Diffusion](https://yeri.ai/#demo)
 - [:star: :wrench: Stable Diffusion - Prompt Helper](https://www.stable-diffusion-france.fr/prompt-helper.php)
 - [:star: :wrench: Easy Diffusion - Stable Diffusion UI](https://github.com/cmdr2/stable-diffusion-ui)
 - [:star: :book: Textual Diffusion](https://textual-inversion.github.io/)
