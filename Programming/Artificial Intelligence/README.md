@@ -31,6 +31,7 @@
 - [LM Studio](https://lmstudio.ai/)
 - [NVidia - Chat with RTX](https://www.nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/)
 - [Ollama](https://ollama.com)
+- [:star: Strata](https://github.com/Niko1221/Strata)
 
 #### Gemini
 - [:star: :wrench: Gemini](https://gemini.google.com/app)
@@ -89,6 +90,9 @@
 - [:wrench: ElevenLabs](https://elevenlabs.io)
 - [:star: Sesame](https://www.sesame.com/)
 
+### Voice Dictation
+- [:star: Hex](https://anoma.ly/hex/)
+
 #### Models
 - [:star: :wrench: CivitAi - Stable Diffusion Models](https://civitai.com)
 - [OpenAI - Open Models](http://openai.com/open-models)
@@ -98,6 +102,9 @@
 - [:star: :wrench: Phind](https://www.phind.com/)
 - [:star: :wrench: Google Lens](https://lens.google/intl/fr/)
 - [:star: :wrench: Consensus: Scientific research](https://consensus.app/search/)
+
+### Browse Engine
+- [OpenCode Browse](https://chromewebstore.google.com/detail/opencode-browse/mfnicocicmmlkpjnaffgihfjhdgjkdjg)
 
 ### Copilot
 - [:star: :wrench: Cursor.so](https://www.cursor.so)
