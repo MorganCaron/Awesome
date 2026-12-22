@@ -106,6 +106,9 @@
 ### Browse Engine
 - [OpenCode Browse](https://chromewebstore.google.com/detail/opencode-browse/mfnicocicmmlkpjnaffgihfjhdgjkdjg)
 
+### Computer Use
+- [Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
+
 ### Copilot
 - [:star: :wrench: Cursor.so](https://www.cursor.so)
 - [:star: :wrench: Github Copilot](https://copilot.github.com/)
