@@ -7,6 +7,7 @@
 - [:star: Nushell](https://www.nushell.sh)
 - [:wrench: Explain Shell](https://explainshell.com/)
 - [Rio](https://raphamorim.io/rio/)
+- [:star: Zellij](https://zellij.dev)
 
 ### Prompt
 - [oh-my-zsh](https://ohmyz.sh)
