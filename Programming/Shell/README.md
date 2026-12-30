@@ -7,12 +7,14 @@
 - [:star: Nushell](https://www.nushell.sh)
 - [:wrench: Explain Shell](https://explainshell.com/)
 - [Rio](https://raphamorim.io/rio/)
-- [:star: Zellij](https://zellij.dev)
 
 ### Prompt
 - [oh-my-zsh](https://ohmyz.sh)
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 - [:star: Starship](https://starship.rs)
+
+### Multiplexer
+- [:star: Zellij](https://zellij.dev)
 
 ---
 

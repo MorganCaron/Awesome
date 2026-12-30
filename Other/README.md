@@ -40,6 +40,11 @@
 - [:wrench: AnyDesk](https://anydesk.com/)
 - [:wrench: Teamviewer](https://www.teamviewer.com/)
 
+## File synchronization
+- [:star: Mega](https://mega.nz)
+- [Dropbox](https://www.dropbox.com/)
+- [:star: Syncthing](https://syncthing.net/)
+
 ## DNS
 - [1.1.1.1](https://1.1.1.1)
 
@@ -84,7 +89,6 @@
 - [:star: :wrench: Takeout Google](https://takeout.google.com)
 
 ## Duplicate files
-
 - [:wrench: Czkawka](https://czkawka.net)
 - [:wrench: dupeGuru](https://dupeguru.voltaicideas.net)
 - [:wrench: AllDup](https://alldup.de/en/alldup/download.php)
